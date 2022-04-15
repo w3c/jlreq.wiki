@@ -2,6 +2,11 @@
 
 Based on discussions among MURATA Makoto, Florian Rivoal, Elika Etemad, and Shimono Atsushi.
 
+## Instruction to edit
+
+(for now; would be updated following conversations) Please leave your comments directly into `comments` section as itemized list, with your name.
+No issue (nor PR) is required for leaving comment.
+
 ## Background and motivation
 
 The terminology in JLreq is chaotic.
@@ -25,6 +30,8 @@ We propose not to use this term for pointing any certain definition, and to use 
 
 #### comments
 
+* (comments go here)
+
 ### Ruby base and annotation
 
 Use `ruby base` and `ruby annotation`.
@@ -36,6 +43,10 @@ Ruby base does not necessary consist of text, and expressions or images are also
 Therefore, we would propose not to use terms like `base character` or `base text`, unless term is used in a case 
 that ruby base is a sequence of characters. 
 
+#### comments
+
+* (comments go here)
+
 ### Style of ruby annotation assignment
 
 Use `mono-style ruby`, `group-style ruby`, and `jukugo-style ruby`.
@@ -43,6 +54,10 @@ All three terms are used for styling as pairs of ruby annotations and their ruby
 (These terms are Japanese specific?)
 
 (formally written definition should be inserted here, like from simple-ruby, with images)
+
+#### comments
+
+* (comments go here)
 
 ### Fully or partially annotated ruby
 
@@ -56,6 +71,10 @@ In the current JLreq terminology, `general ruby` and `para ruby` are defined and
 `para ruby` came from Japanese term `パラルビ`. 
 These concepts does not appear in css-text specification, but are used in use case documents.
 
+#### comments
+
+* (comments go here)
+
 ### No specific terminology definition for pairs of ruby bases and ruby annotations
 
 Some terms are desired to describe handling of ruby before or after line breaking. 
@@ -65,10 +84,16 @@ In the case of jukugo-ruby, line breaking may divide one base-annotation pair in
 
 No term is proposed in this terminology document, since different technologies handle such pairs differently.
 
+#### comments
+
+* (comments go here)
+
 ### Sequence of rt and rb elements
 
 Use `interleaved ruby` for base-annotation pairs in sequence, like 'rb rt rb rt rb rt' in HTML markup, 
 and `layerd ruby` for ruby bases followed by ruby annotations, like 'rb rb rb rt rt rt' in HTML markup. 
 
+#### comments
 
+* (comments go here)
 
