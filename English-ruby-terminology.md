@@ -7,6 +7,8 @@ Based on discussions among MURATA Makoto, Florian Rivoal, Elika Etemad, and Shim
 (for now; would be updated following conversations) Please leave your comments directly into `comments` section as itemized list, with your name.
 No issue (nor PR) is required for leaving comment.
 
+If you are against to have some terms, leave these as comment for each one. If you have additional terms, add them at the bottom (into `Additional terms`)
+
 ## Background and motivation
 
 The terminology in JLreq is chaotic.
@@ -97,3 +99,4 @@ and `layerd ruby` for ruby bases followed by ruby annotations, like 'rb rb rb rt
 
 * (comments go here)
 
+## Additional terms
