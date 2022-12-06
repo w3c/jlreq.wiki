@@ -70,8 +70,10 @@ another is attaching ruby annotations to the first occurrence of each sequence o
 in each page or in the entire book. 
 
 In the current JLreq terminology, `general ruby` and `para ruby` are defined and used. 
-`para ruby` came from Japanese term `パラルビ`. 
-These concepts does not appear in css-text specification, but are used in use case documents.
+`para ruby` came from the Japanese term `パラルビ`. 
+These concepts do not appear in the css-text specification, but are used in use case documents.
+
+Note: In the JLreq TF, the origin of `パラルビ` was discussed. Kobayashi-san argued that `パラ` is not `partial` or `parallel` and that it came from `パラパラ` in Japanese.  The other attendees agreed.  I am inclined to adopt `para ruby` and `sou ruby`.
 
 #### comments
 
