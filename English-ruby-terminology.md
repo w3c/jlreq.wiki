@@ -81,7 +81,7 @@ Note: In the JLreq TF, the origin of `パラルビ` was discussed. Kobayashi-san
 
 ### No specific terminology definition for pairs of ruby bases and ruby annotations
 
-Some terms are desired to describe handling of ruby before or after line breaking. 
+Some terms are desired to describe pairs of ruby bases and ruby annotations (before or after line breaking?). 
 Recall that ruby elements of HTML have both ruby bases and ruby annoations, 
 also recall that a ruby element can have multiple base-annotation pairs.
 In the case of jukugo-ruby, line breaking may divide one base-annotation pair into two things.
