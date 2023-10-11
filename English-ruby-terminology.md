@@ -63,17 +63,13 @@ All three terms are used for styling as pairs of ruby annotations and their ruby
 
 ### Fully or partially annotated ruby
 
-Use `fully-annotated ruby markup` and `partially-annotated ruby markup` (or `ruby style`).
-Several styles are used for attaching ruby annotations in commercial books, 
-one is attaching ruby annotations to all of the CJK ideographic characters over the book, 
-another is attaching ruby annotations to the first occurrence of each sequence of CJK ideographic characters 
-in each page or in the entire book. 
+Use `fully-annotated ruby markup` and `partially-annotated ruby markup` (or `ruby style`) rather than `general ruby` and `para ruby`.
 
 In the current JLreq terminology, `general ruby` and `para ruby` are defined and used. 
 `para ruby` came from the Japanese term `パラルビ`. 
 These concepts do not appear in the css-text specification, but are used in use case documents.
 
-Note: In the JLreq TF, the origin of `パラルビ` was discussed. Kobayashi-san argued that `パラ` is not `partial` or `parallel` and that it came from `パラパラ` in Japanese.  The other attendees agreed.  I am inclined to adopt `para ruby` and `sou ruby`.
+Note: In the JLreq TF, the origin of `パラルビ` was discussed. Kobayashi-san argued that `パラ` is not `partial` or `parallel` and that it came from `パラパラ` in Japanese.  The other attendees agreed. 
 
 #### comments
 
