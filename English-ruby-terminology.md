@@ -24,11 +24,9 @@ This document is written by group of terms, instead of each term, to make ease o
 
 ### Ruby
 
-There are many usages of this term, such as pointing ruby annotations, pairs of ruby base and ruby annotation, or 
-a concept to attach ruby annotations to their ruby bases. 
+There are at least two ways to use this term.  It may refer to ruby annotations.  It may refer to pairs of ruby base and ruby annotation (e.g., the ruby element of HTML). 
 
-It is too late to have concensus on choosing one as a definition from these.
-We propose not to use this term for pointing any certain definition, and to use only for showing broad concept of 'ruby'.
+It is too late to choose one of them.  We propose not to use this term for anything specific.
 
 #### comments
 
@@ -41,9 +39,8 @@ Use `ruby base` and `ruby annotation`.
 
 (formally written definition should be inserted here, with image?)
 
-Ruby base does not necessary consist of text, and expressions or images are also used as ruby base. 
-Therefore, we would propose not to use terms like `base character` or `base text`, unless term is used in a case 
-that ruby base is a sequence of characters. 
+Ruby bases do not necessarily consist of text.  Math expressions or images may be used as ruby bases. 
+We would propose not to use terms like `base character` or `base text`. 
 
 #### comments
 
@@ -51,11 +48,8 @@ that ruby base is a sequence of characters.
 
 ### Style of ruby annotation assignment
 
-Use `mono-style ruby`, `group-style ruby`, and `jukugo-style ruby`.
-All three terms are used for styling as pairs of ruby annotations and their ruby base. 
-(These terms are Japanese specific?)
+The JLreq TF agreed not to adopt any specific terms such as `mono-style ruby`, `group-style ruby`, and `jukugo-style ruby`.  
 
-(formally written definition should be inserted here, like from simple-ruby, with images)
 
 #### comments
 
