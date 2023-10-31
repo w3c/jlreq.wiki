@@ -67,12 +67,12 @@ Note: In the JLreq TF, the origin of `パラルビ` was discussed. Kobayashi-san
 
 #### comments
 
-* (comments go here)
+* JLreq TF is inclined to use 'sou-ruby' and 'para-ruby'.
 
 ### No specific terminology definition for pairs of ruby bases and ruby annotations
 
 Some terms are desired to describe pairs of ruby bases and ruby annotations (before or after line breaking?). 
-Recall that ruby elements of HTML have both ruby bases and ruby annoations, 
+Recall that ruby elements of HTML have both ruby bases and ruby annotations, 
 also recall that a ruby element can have multiple base-annotation pairs.
 In the case of jukugo-ruby, line breaking may divide one base-annotation pair into two things.
 
@@ -89,6 +89,6 @@ and `layerd ruby` for ruby bases followed by ruby annotations, like 'rb rb rb rt
 
 #### comments
 
-* (comments go here)
+* JLreq TF thinks that this term does not have to be defined in the I18N glossary.  It may be defined in HTML or CSS Ruby.
 
 ## Additional terms
