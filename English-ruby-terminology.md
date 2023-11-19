@@ -53,7 +53,7 @@ The JLreq TF agreed not to adopt any specific terms such as `mono-style ruby`, `
 
 #### comments
 
-* (comments go here)
+* kida: The reason why we decided not to use these terms is to generalise ruby layout descriptions. These terms assume that the base text is a string of Kanji and the ruby annotation is a string of Kana. The distinction between the Mono- and the Group- is if the base text consists of more than one Kanji. The distinction between the Group- and the Jukugo- is if the ruby is segmented. The segmentation controls the layout and if they are line-foldable at the segment boundaries.
 
 ### Fully or partially annotated ruby
 
@@ -80,7 +80,7 @@ No term is proposed in this terminology document, since different technologies h
 
 #### comments
 
-* (comments go here)
+* Kida: This term is necessary when we describe the layout for segmented ruby (i.e. like Jukugo-ruby). How about 'Segmented Ruby' and 'Ruby segments'?
 
 ### Sequence of rt and rb elements
 
@@ -90,5 +90,6 @@ and `layerd ruby` for ruby bases followed by ruby annotations, like 'rb rb rb rt
 #### comments
 
 * JLreq TF thinks that this term does not have to be defined in the I18N glossary.  It may be defined in HTML or CSS Ruby.
+* Kida: What are differences between these two? We would not need names *if* they are semantically equivalent.
 
 ## Additional terms
