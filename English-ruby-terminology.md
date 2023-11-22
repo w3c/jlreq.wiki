@@ -91,5 +91,5 @@ and `layerd ruby` for ruby bases followed by ruby annotations, like 'rb rb rb rt
 
 * JLreq TF thinks that this term does not have to be defined in the I18N glossary.  It may be defined in HTML or CSS Ruby.
 * Kida: What are differences between these two? We would not need names *if* they are semantically equivalent.
-
+* ri: I had to come up with terms to describe these two approaches many years back, and settled on Interleaved Ruby and Tabular Ruby - see https://www.w3.org/International/articles/ruby/markup.en.html#tags where i used these terms in 2016.  In https://www.w3.org/International/articles/ruby/markup.en.html#tabular i explain the rationale for using 'tabular' (see just below the grey box).  I'd like to recommend that we continue using 'tabular ruby' so that i don't have to find and rewrite all the existing material referring to this.
 ## Additional terms
