@@ -4,8 +4,7 @@ Based on discussions among MURATA Makoto, Florian Rivoal, Elika Etemad, and Shim
 
 ## Instruction to edit
 
-(for now; would be updated following conversations) Please leave your comments directly into `comments` section as itemized list, with your name.
-No issue (nor PR) is required for leaving comment.
+(2024-06) Discussions in progress [here](https://github.com/w3c/jlreq/issues/385)
 
 If you are against to have some terms, leave these as comment for each one. If you have additional terms, add them at the bottom (into `Additional terms`)
 
