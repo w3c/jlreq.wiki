@@ -30,7 +30,7 @@ It is too late to choose one of them.  We propose not to use this term for anyth
 
 #### comments
 
-* kida: how about to leave the term as a name for the feature as a whole?  For example the title of this document is "Ruby terminology". We need a term that describes the feature as a whole.
+* kida: how about to leave the term as a name for the feature as a whole?  For example the title of this document is "Ruby terminology". We need a term that describes the feature as a whole. [MM: Agree to use this term generically.]
 
 ### Ruby base and annotation
 
